@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FAF9F5;
+  --surface: #FFFFFF;
+  --surface-subtle: #F3F1EB;
+  --foreground: #181816;
+  --foreground-muted: #63605A;
+  --border: #EAE6DD;
+  --border-strong: #DCD8CE;
+  --accent: #FF4F00;
+  --accent-soft: #FFF0E8;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background-color: #FFD3BF;
+    color: #181816;
+  }
+}
