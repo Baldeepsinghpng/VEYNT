@@ -282,7 +282,7 @@ export function Sidebar({ className, totalProjectsCount = 5 }: SidebarProps) {
             <span className="text-[10px] font-mono text-brand-orange">PORTFOLIO</span>
           </div>
           <p className="text-[11px] text-charcoal-600 leading-relaxed font-sans">
-            Created for FORMAS.AI Product &amp; Tech Internship review.
+            Independent AI design system &amp; generative workspace prototype.
           </p>
         </div>
 

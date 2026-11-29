@@ -83,19 +83,19 @@ export default function Home() {
               </div>
             </div>
 
-            {/* CTAs */}
-            <div className="pt-4 flex flex-wrap items-center gap-3">
-              <Link
-                href="/dashboard"
-                className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-md text-sm font-medium bg-charcoal-950 text-warm-50 hover:bg-charcoal-800 transition-all shadow-subtle hover:shadow-card group"
-              >
-                <span>Launch Studio Dashboard</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-              </Link>
-              <div className="text-xs text-charcoal-500 font-mono">
-                Stage 1 Scaffolding Complete
+              {/* CTAs */}
+              <div className="pt-4 flex flex-wrap items-center gap-3">
+                <Link
+                  href="/dashboard"
+                  className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-md text-sm font-medium bg-charcoal-950 text-warm-50 hover:bg-charcoal-800 transition-all shadow-subtle hover:shadow-card group"
+                >
+                  <span>Launch Studio Dashboard</span>
+                  <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                </Link>
+                <div className="text-xs text-charcoal-500 font-mono">
+                  Autonomous Design Workspace
+                </div>
               </div>
-            </div>
           </div>
 
           {/* Right Column: Editorial Spec Card */}

@@ -266,7 +266,7 @@ export default function LoginPage() {
 
           <div className="flex items-center space-x-4">
             <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-[11px] font-mono bg-warm-200 text-charcoal-700 border border-charcoal-300">
-              Phase 2B Auth
+              Authentication Portal
             </span>
           </div>
         </div>

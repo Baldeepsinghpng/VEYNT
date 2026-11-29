@@ -25,6 +25,14 @@ import { cn } from "@/lib/utils";
 type FilterStatus = "all" | ProjectStatus;
 type SortOption = "priority" | "progress" | "deadline" | "recent";
 
+// Priority weight helper for sorting
+const PRIORITY_WEIGHTS: Record<string, number> = {
+  urgent: 4,
+  high: 3,
+  medium: 2,
+  low: 1,
+};
+
 export default function DashboardPage() {
   const [projects, setProjects] = useState<Project[]>([]);
   const [summary, setSummary] = useState<DashboardSummary | null>(null);
@@ -69,14 +77,6 @@ export default function DashboardPage() {
     };
   }, [projects]);
 
-  // Priority weight helper for sorting
-  const priorityWeights: Record<string, number> = {
-    urgent: 4,
-    high: 3,
-    medium: 2,
-    low: 1,
-  };
-
   // Filtered and sorted projects
   const filteredProjects = useMemo(() => {
     let result = [...projects];
@@ -110,7 +110,7 @@ export default function DashboardPage() {
     result.sort((a, b) => {
       if (sortBy === "priority") {
         return (
-          (priorityWeights[b.priority] || 0) - (priorityWeights[a.priority] || 0)
+          (PRIORITY_WEIGHTS[b.priority] || 0) - (PRIORITY_WEIGHTS[a.priority] || 0)
         );
       }
       if (sortBy === "progress") {

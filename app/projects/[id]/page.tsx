@@ -192,11 +192,17 @@ export default async function ProjectWorkspacePage({
               </div>
 
               {project.concepts.length === 0 ? (
-                <div className="p-6 text-center text-xs text-charcoal-500 space-y-2 border border-dashed border-charcoal-200 rounded-lg">
-                  <p>No concepts generated yet for this project.</p>
-                  <p className="text-[11px] text-charcoal-400">
-                    Use the upcoming AI Concept Generator in Stage 3 to generate structured tokens.
-                  </p>
+                <div className="p-6 text-center text-xs text-charcoal-500 space-y-3 border border-dashed border-charcoal-200 rounded-lg">
+                  <p>No design concepts attached to this project yet.</p>
+                  <div>
+                    <Link
+                      href="/studio"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium bg-brand-orange text-white hover:opacity-90 transition-opacity shadow-subtle"
+                    >
+                      <Sparkles className="w-3.5 h-3.5" />
+                      <span>Generate in Concept Studio</span>
+                    </Link>
+                  </div>
                 </div>
               ) : (
                 project.concepts.map((concept) => (
